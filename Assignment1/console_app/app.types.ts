@@ -1,0 +1,3 @@
+type CountryInfo = {
+  fullCountryNames: string;
+};
