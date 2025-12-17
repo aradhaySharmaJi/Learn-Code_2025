@@ -1,0 +1,27 @@
+{
+  "name": "learn-code_2025",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "console-app": "ts-node Assignment1/console_app/app.ts",
+    "run-ts": "ts-node"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aradhaySharmaJi/Learn-Code_2025.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aradhaySharmaJi/Learn-Code_2025/issues"
+  },
+  "homepage": "https://github.com/aradhaySharmaJi/Learn-Code_2025#readme",
+  "devDependencies": {
+    "@types/node": "^25.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
